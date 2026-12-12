@@ -1,0 +1,1 @@
+{"author":"","dependencies":{"genlayer-js":"^2.2.0"},"description":"Consensus sentiment oracle Intelligent Contract on GenLayer: validators fetch a public evidence URL and agree on a fixed sentiment bucket for a topic.","keywords":[],"license":"MIT","name":"genlayer-sentiment-oracle","scripts":{"deploy":"node scripts/deploy.mjs"},"type":"module","version":"1.0.0"}

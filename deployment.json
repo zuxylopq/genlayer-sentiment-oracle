@@ -1,0 +1,16 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "contract_address": "0xde2ec6E80C3c2beCee18e97fFDd4684e7bd7756F",
+  "deploy_tx": "0x45c20fbe852c5b20290b2efc72e90657e2b56e7803bcef59a46c26e7e9d637aa",
+  "deployer": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+  "demo_reading": {
+    "request_id": "demo-bitcoin-wikipedia",
+    "topic": "Bitcoin",
+    "evidence_url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "tx": "0x5c0ff0bed5930ca78c5b3012bfcb7ee9172f6d0ea3f37513a1426ea3bcef109a",
+    "sentiment": "NEUTRAL"
+  },
+  "deployed_at": "2026-12-12T04:40:36.600Z"
+}
